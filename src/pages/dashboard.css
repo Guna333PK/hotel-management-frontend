@@ -1,0 +1,10 @@
+.dashboard {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+    url("/images/bar.jpg"),
+    url("/images/pool.webp"),
+    url("/images/restaurant.webp");
+  background-size: cover;
+  background-blend-mode: overlay;
+}

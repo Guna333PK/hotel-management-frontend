@@ -1,0 +1,57 @@
+.rooms-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+              url("/images/hotel.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.title {
+  color: gold;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.room-card {
+  background: rgba(0,0,0,0.8);
+  border: 2px solid gold;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 15px gold;
+}
+
+.room-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.room-card h3 {
+  color: gold;
+}
+
+.room-card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: gold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.booked {
+  color: red;
+  font-weight: bold;
+}
